@@ -1,0 +1,5 @@
+org\coan\service\LoginAndRegistServiceTest.class
+org\coan\service\TradeTest.class
+org\coan\service\CrawlerTest.class
+org\coan\redis\RedisTest.class
+org\coan\CoanBackEndApplicationTests.class
